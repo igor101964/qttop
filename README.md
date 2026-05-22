@@ -1,4 +1,4 @@
-# QttTop — Performance Monitoring Tool
+# QtTop — Performance Monitoring Tool
 
 **QtTop** is a lightweight, real-time system performance monitor built with Qt6.  
 Runs on Linux x86_64 and ARM (Raspberry Pi). Features dark and light themes, per-core CPU graphs,  
